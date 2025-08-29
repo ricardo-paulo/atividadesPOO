@@ -2,6 +2,9 @@ package ricardo_paulo.net;
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Escolha uma branch para visualizar uma atividade.");
+        Exercise myExercise = new Exercise("Agachamento", 5, 5);
+        myExercise.showExercise();
+        myExercise.alterExercise("Supino com barra", 10, 7);
+        myExercise.showExercise();
     }
 }
