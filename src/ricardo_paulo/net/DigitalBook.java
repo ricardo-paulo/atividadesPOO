@@ -1,4 +1,4 @@
-package ricardo_paulo.net.Book;
+package ricardo_paulo.net;
 
 import java.security.InvalidParameterException;
 
@@ -88,7 +88,7 @@ public class DigitalBook {
         System.out.println(title);
         System.out.println(author);
         System.out.println(fileLength);
-        System.out.println(price);
+        System.out.printf("%.2f\n", price);
     }
 
 }
